@@ -1,0 +1,67 @@
+[
+  {
+    "user_id": "025b1d7f",
+    "title": "Full Stack Ai Engineer",
+    "skills": [
+      "Python",
+      "Generative-Ai",
+      "numpy",
+      "ollama",
+      "langgraph",
+      "langchain",
+      "C++",
+      "fastapi",
+      "next.js",
+      "node.js"
+    ],
+    "experience_years": 2,
+    "location": "Dhaka, Bangladesh",
+    "bio": "Hey there! I'm Asif Shawon, a dynamic Artificial Intelligence Engineer known for my expertise in machine learning and deep learning algorithms. I excel in developing AI and ML models, crunching complex data sets, and implementing natural language processing techniques. My coding playground includes Python and R, and I'm all about solving problems and delivering successful projects. Let's chat about how I can bring my skills to the table and drive innovation in advanced AI technologies.",
+    "education": "BSc. in CSE from North South University",
+    "email_notifications": true
+  },
+  {
+    "user_id": "js001",
+    "title": "Senior Frontend Developer",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "TailwindCSS",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Redux",
+      "Material-UI",
+      "Jest",
+      "Figma"
+    ],
+    "experience_years": 5,
+    "location": "Banani, Dhaka",
+    "bio": "Passionate frontend developer with 5+ years of experience building beautiful, responsive web applications for top Bangladeshi tech companies. Specialized in React ecosystem and modern web technologies. I love creating pixel-perfect user interfaces and optimizing performance for local and international clients. Strong advocate for clean code, accessibility, and user-centered design. Always eager to contribute to Bangladesh's growing tech industry.",
+    "education": "BSc in Computer Science & Engineering from BUET",
+    "email_notifications": true
+  },
+  {
+    "user_id": "js002",
+    "title": "Full Stack Software Engineer",
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Microservices",
+      "Docker",
+      "AWS",
+      "PostgreSQL",
+      "MongoDB",
+      "React",
+      "Node.js",
+      "Git",
+      "CI/CD"
+    ],
+    "experience_years": 6,
+    "location": "Gulshan, Dhaka",
+    "bio": "Versatile full-stack engineer with extensive experience in building scalable enterprise applications for both local and international clients. Expert in Java backend development, cloud infrastructure, and modern frontend frameworks. Led multiple teams in migrating legacy systems to microservices architecture. Passionate about system design, code quality, and mentoring junior developers. Committed to advancing Bangladesh's software industry through quality engineering practices.",
+    "education": "BSc in Software Engineering from IUT, Gazipur",
+    "email_notifications": true
+  }
+]

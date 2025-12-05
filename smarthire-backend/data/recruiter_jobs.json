@@ -1,0 +1,122 @@
+[
+  {
+    "id": "job001",
+    "title": "Senior React Developer",
+    "company": "BdJobs Limited",
+    "recruiter_id": "rec001",
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "TailwindCSS",
+      "Redux",
+      "REST API"
+    ],
+    "experience_required": 4,
+    "location": "Banani, Dhaka",
+    "description": "BdJobs Limited is looking for a talented Senior React Developer to join our growing engineering team. You'll be responsible for building cutting-edge web applications for Bangladesh's largest job portal, mentoring junior developers, and contributing to architectural decisions. Must have strong experience with React, TypeScript, and modern frontend development practices. Competitive salary with performance bonuses.",
+    "salary_range": "৳80,000 - ৳120,000",
+    "status": "active",
+    "created_at": "2025-10-01T10:00:00.000000"
+  },
+  {
+    "id": "job002",
+    "title": "Full Stack Engineer",
+    "company": "BdJobs Limited",
+    "recruiter_id": "rec001",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "React",
+      "PostgreSQL",
+      "Docker",
+      "AWS"
+    ],
+    "experience_required": 5,
+    "location": "Gulshan, Dhaka",
+    "description": "Join our team as a Full Stack Engineer and work on challenging projects that impact millions of job seekers and employers across Bangladesh. You'll design and implement scalable backend services, create intuitive user interfaces, and collaborate with cross-functional teams. Strong communication skills and experience with agile methodologies required. Great opportunity for career growth.",
+    "salary_range": "৳90,000 - ৳140,000",
+    "status": "active",
+    "created_at": "2025-10-05T14:30:00.000000"
+  },
+  {
+    "id": "job003",
+    "title": "DevOps Engineer",
+    "company": "BdJobs Limited",
+    "recruiter_id": "rec001",
+    "required_skills": [
+      "Docker",
+      "AWS",
+      "CI/CD",
+      "Linux",
+      "Python",
+      "Jenkins"
+    ],
+    "experience_required": 3,
+    "location": "Remote (Bangladesh)",
+    "description": "We're seeking a skilled DevOps Engineer to optimize our cloud infrastructure and deployment pipelines. You'll work on automation, monitoring, and scaling our systems to handle millions of daily users. Experience with AWS, Docker, and CI/CD is essential. Remote-friendly position with flexible hours. Contribute to one of Bangladesh's most visited websites.",
+    "salary_range": "৳70,000 - ৳110,000",
+    "status": "active",
+    "created_at": "2025-10-10T09:00:00.000000"
+  },
+  {
+    "id": "job004",
+    "title": "Mobile App Developer (Flutter)",
+    "company": "SSL Wireless",
+    "recruiter_id": "rec002",
+    "required_skills": [
+      "Flutter",
+      "Dart",
+      "REST API",
+      "Firebase",
+      "Android",
+      "iOS"
+    ],
+    "experience_required": 3,
+    "location": "Mohakhali, Dhaka",
+    "description": "SSL Wireless is looking for an experienced Mobile App Developer to work on innovative fintech and payment solutions. You'll build cross-platform mobile applications using Flutter that serve millions of Bangladeshi users. Strong background in mobile development and API integration required. Be part of Bangladesh's digital payment revolution!",
+    "salary_range": "৳75,000 - ৳120,000",
+    "status": "active",
+    "created_at": "2025-10-15T11:00:00.000000"
+  },
+  {
+    "id": "job005",
+    "title": "Frontend Developer (React)",
+    "company": "SSL Wireless",
+    "recruiter_id": "rec002",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "TailwindCSS",
+      "Figma"
+    ],
+    "experience_required": 2,
+    "location": "Dhanmondi, Dhaka",
+    "description": "Join our creative team as a Frontend Developer and help build beautiful, user-friendly payment and fintech applications. You'll collaborate with designers and backend engineers to create responsive web experiences for Bangladesh's growing digital economy. We value creativity, attention to detail, and passion for clean code. Great opportunity for growth and learning in fintech.",
+    "salary_range": "৳50,000 - ৳80,000",
+    "status": "active",
+    "created_at": "2025-10-20T13:00:00.000000"
+  },
+  {
+    "id": "job006",
+    "title": "Backend Engineer (Node.js)",
+    "company": "SSL Wireless",
+    "recruiter_id": "rec002",
+    "required_skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "REST API",
+      "Microservices",
+      "Redis"
+    ],
+    "experience_required": 4,
+    "location": "Remote (Dhaka Based)",
+    "description": "We're looking for an experienced Backend Engineer to design and build robust APIs and services for our payment gateway and fintech platforms. You'll work on microservices architecture, database optimization, and payment system integration. Must have strong problem-solving skills and experience with Node.js ecosystem. Remote position with competitive compensation and benefits.",
+    "salary_range": "৳70,000 - ৳110,000",
+    "status": "active",
+    "created_at": "2025-10-25T15:00:00.000000"
+  }
+]

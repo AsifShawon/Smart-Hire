@@ -1,0 +1,122 @@
+[
+  {
+    "id": "j1",
+    "title": "Senior React Developer",
+    "company": "TechCorp",
+    "required_skills": ["React", "TypeScript", "Node.js", "GraphQL", "Redux", "Next.js", "Testing"],
+    "experience_required": 5,
+    "location": "San Francisco, CA",
+    "description": "We're looking for a senior React developer to lead our frontend team. You'll build scalable web applications and mentor junior developers.",
+    "salary_range": "$140k - $180k"
+  },
+  {
+    "id": "j2",
+    "title": "DevOps Lead",
+    "company": "CloudScale Inc",
+    "required_skills": ["Kubernetes", "Docker", "AWS", "Terraform", "CI/CD", "Python", "Monitoring"],
+    "experience_required": 6,
+    "location": "Remote",
+    "description": "Join our DevOps team to build and maintain our cloud infrastructure. Experience with Kubernetes and AWS required.",
+    "salary_range": "$150k - $190k"
+  },
+  {
+    "id": "j3",
+    "title": "Machine Learning Engineer",
+    "company": "AI Innovations",
+    "required_skills": ["Python", "TensorFlow", "PyTorch", "MLOps", "Docker", "AWS", "Deep Learning"],
+    "experience_required": 4,
+    "location": "Boston, MA",
+    "description": "Work on cutting-edge AI projects. Deploy machine learning models at scale and collaborate with research teams.",
+    "salary_range": "$135k - $175k"
+  },
+  {
+    "id": "j4",
+    "title": "Full Stack Engineer",
+    "company": "StartupXYZ",
+    "required_skills": ["React", "Node.js", "PostgreSQL", "AWS", "Docker", "TypeScript", "REST APIs"],
+    "experience_required": 3,
+    "location": "Austin, TX",
+    "description": "Join our fast-growing startup. Build features end-to-end and shape our product direction.",
+    "salary_range": "$110k - $145k"
+  },
+  {
+    "id": "j5",
+    "title": "Backend Java Developer",
+    "company": "Enterprise Solutions",
+    "required_skills": ["Java", "Spring Boot", "Microservices", "Kafka", "MySQL", "Docker", "Kubernetes"],
+    "experience_required": 5,
+    "location": "Seattle, WA",
+    "description": "Develop robust backend services for our enterprise platform. Work with modern microservices architecture.",
+    "salary_range": "$130k - $165k"
+  },
+  {
+    "id": "j6",
+    "title": "Cloud Solutions Architect",
+    "company": "MegaCorp",
+    "required_skills": ["AWS", "Azure", "Terraform", "Kubernetes", "Security", "Microservices", "Network Design"],
+    "experience_required": 8,
+    "location": "Los Angeles, CA",
+    "description": "Design and implement cloud solutions for Fortune 500 clients. Lead technical architecture decisions.",
+    "salary_range": "$170k - $220k"
+  },
+  {
+    "id": "j7",
+    "title": "Data Scientist",
+    "company": "DataDriven Corp",
+    "required_skills": ["Python", "Machine Learning", "SQL", "Statistics", "Pandas", "Data Visualization", "R"],
+    "experience_required": 3,
+    "location": "New York, NY",
+    "description": "Analyze large datasets and build predictive models. Work closely with product teams to drive insights.",
+    "salary_range": "$120k - $155k"
+  },
+  {
+    "id": "j8",
+    "title": "Mobile App Developer",
+    "company": "MobileFirst",
+    "required_skills": ["React Native", "iOS", "Android", "TypeScript", "Firebase", "REST APIs"],
+    "experience_required": 4,
+    "location": "Chicago, IL",
+    "description": "Build beautiful mobile applications for iOS and Android. Focus on performance and user experience.",
+    "salary_range": "$115k - $150k"
+  },
+  {
+    "id": "j9",
+    "title": "Frontend Engineer",
+    "company": "DesignTech",
+    "required_skills": ["Vue.js", "JavaScript", "CSS3", "Webpack", "REST APIs", "Git"],
+    "experience_required": 2,
+    "location": "Portland, OR",
+    "description": "Create stunning user interfaces with Vue.js. Collaborate with designers to bring mockups to life.",
+    "salary_range": "$95k - $125k"
+  },
+  {
+    "id": "j10",
+    "title": "Security Engineer",
+    "company": "SecureCloud",
+    "required_skills": ["Cybersecurity", "Cloud Security", "Python", "Penetration Testing", "AWS", "Compliance"],
+    "experience_required": 5,
+    "location": "Washington, DC",
+    "description": "Protect our cloud infrastructure from security threats. Conduct security audits and implement best practices.",
+    "salary_range": "$140k - $180k"
+  },
+  {
+    "id": "j11",
+    "title": "Product Manager - Tech",
+    "company": "ProductCo",
+    "required_skills": ["Product Strategy", "Agile", "Data Analysis", "SQL", "User Research", "Leadership"],
+    "experience_required": 7,
+    "location": "Denver, CO",
+    "description": "Lead product development for our SaaS platform. Define roadmap and work with engineering teams.",
+    "salary_range": "$145k - $185k"
+  },
+  {
+    "id": "j12",
+    "title": "AI Research Engineer",
+    "company": "DeepMind Labs",
+    "required_skills": ["Python", "PyTorch", "TensorFlow", "Deep Learning", "NLP", "Computer Vision", "Research"],
+    "experience_required": 4,
+    "location": "San Jose, CA",
+    "description": "Conduct research in deep learning and deploy AI models. Work on NLP and computer vision projects.",
+    "salary_range": "$150k - $200k"
+  }
+]

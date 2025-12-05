@@ -1,0 +1,92 @@
+[
+  {
+    "id": "5e366b46",
+    "job_id": "j9",
+    "job_seeker_id": "025b1d7f",
+    "status": "pending",
+    "applied_at": "2025-11-07T04:11:07.742009",
+    "cover_letter": null,
+    "match_score": 0.3
+  },
+  {
+    "id": "7508f356",
+    "job_id": "j4",
+    "job_seeker_id": "025b1d7f",
+    "status": "pending",
+    "applied_at": "2025-11-07T04:11:14.371792",
+    "cover_letter": null,
+    "match_score": 0.24
+  },
+  {
+    "id": "app001",
+    "job_id": "job001",
+    "job_seeker_id": "js001",
+    "status": "reviewed",
+    "applied_at": "2025-10-16T09:30:00.000000",
+    "cover_letter": "Assalamu Alaikum, I am excited to apply for the Senior React Developer position at BdJobs Limited. With over 5 years of experience in frontend development and deep expertise in React, TypeScript, and Next.js, I am confident I can make significant contributions to your team. I have successfully worked on several projects for top Bangladeshi companies involving complex state management with Redux and modern API integrations. I am passionate about creating exceptional user experiences and contributing to Bangladesh's growing tech industry.",
+    "match_score": 0.92
+  },
+  {
+    "id": "app002",
+    "job_id": "job005",
+    "job_seeker_id": "js001",
+    "status": "accepted",
+    "applied_at": "2025-10-21T14:00:00.000000",
+    "cover_letter": "I would love to join SSL Wireless as a Frontend Developer. My experience with React, modern CSS frameworks like TailwindCSS, and design tools like Figma makes me a perfect fit for this role. I am particularly excited about working in the fintech sector and contributing to Bangladesh's digital payment revolution. I enjoy collaborating with designers to bring creative visions to life.",
+    "match_score": 0.95
+  },
+  {
+    "id": "app003",
+    "job_id": "job003",
+    "job_seeker_id": "js001",
+    "status": "rejected",
+    "applied_at": "2025-10-18T11:00:00.000000",
+    "cover_letter": "I am interested in the DevOps Engineer position at BdJobs. While my primary expertise is in frontend development, I have experience working with Docker and CI/CD pipelines in my previous projects and am eager to expand my skills in the DevOps space. I believe my frontend background can provide unique insights into deployment optimization.",
+    "match_score": 0.45
+  },
+  {
+    "id": "app004",
+    "job_id": "job002",
+    "job_seeker_id": "js002",
+    "status": "reviewed",
+    "applied_at": "2025-10-22T10:15:00.000000",
+    "cover_letter": "Assalamu Alaikum, I am applying for the Full Stack Engineer position at BdJobs Limited. With 6 years of experience in full-stack development, I have extensive expertise in Java/Spring Boot backend development and React frontend. I have successfully architected and deployed microservices on AWS, managed PostgreSQL databases for high-traffic applications, and led teams in adopting Docker containerization. I am excited about the opportunity to work on projects that impact millions of Bangladeshi users.",
+    "match_score": 0.94
+  },
+  {
+    "id": "app005",
+    "job_id": "job003",
+    "job_seeker_id": "js002",
+    "status": "pending",
+    "applied_at": "2025-10-23T15:30:00.000000",
+    "cover_letter": "I am very interested in the DevOps Engineer role at BdJobs Limited. My experience includes working extensively with Docker, AWS, and implementing CI/CD pipelines for enterprise applications. I have automated infrastructure deployment and have a strong background in Python scripting for automation tasks. I believe my full-stack background gives me a unique perspective on DevOps practices and I'm excited to work remotely while contributing to Bangladesh's largest job portal.",
+    "match_score": 0.88
+  },
+  {
+    "id": "app006",
+    "job_id": "job006",
+    "job_seeker_id": "js002",
+    "status": "accepted",
+    "applied_at": "2025-10-26T09:00:00.000000",
+    "cover_letter": "I am thrilled to apply for the Backend Engineer position at SSL Wireless. I have strong experience with Node.js and building RESTful APIs, and I'm eager to work in Bangladesh's fintech sector. I have worked extensively with MongoDB, designed microservices architectures, and implemented payment integration systems. The remote nature of this position aligns perfectly with my work preferences, and I'm excited to contribute to SSL Wireless's innovative payment solutions.",
+    "match_score": 0.85
+  },
+  {
+    "id": "app007",
+    "job_id": "job004",
+    "job_seeker_id": "js002",
+    "status": "pending",
+    "applied_at": "2025-10-24T13:45:00.000000",
+    "cover_letter": "I am interested in the Mobile App Developer position at SSL Wireless. While my primary background is in full-stack web development, I have been learning Flutter and have developed a few personal projects. I am eager to transition into mobile development and believe my strong programming skills and problem-solving abilities will help me succeed in this role. I'm particularly excited about working on fintech mobile applications.",
+    "match_score": 0.52
+  },
+  {
+    "id": "96836d6b",
+    "job_id": "j7",
+    "job_seeker_id": "js001",
+    "status": "pending",
+    "applied_at": "2025-11-08T19:41:42.629527",
+    "cover_letter": null,
+    "match_score": 0.3
+  }
+]

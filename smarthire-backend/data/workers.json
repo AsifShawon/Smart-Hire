@@ -1,0 +1,92 @@
+[
+  {
+    "id": "w1",
+    "name": "Sarah Chen",
+    "title": "Senior Full Stack Developer",
+    "skills": ["JavaScript", "React", "Node.js", "Python", "PostgreSQL", "Docker", "AWS", "TypeScript", "GraphQL", "Redis"],
+    "experience_years": 7,
+    "location": "San Francisco, CA",
+    "bio": "Passionate full-stack developer with 7+ years of experience building scalable web applications. Specialized in React ecosystem and cloud architecture."
+  },
+  {
+    "id": "w2",
+    "name": "Michael Rodriguez",
+    "title": "DevOps Engineer",
+    "skills": ["Kubernetes", "Docker", "AWS", "Terraform", "Python", "CI/CD", "Monitoring", "Linux", "Ansible", "Jenkins"],
+    "experience_years": 5,
+    "location": "Austin, TX",
+    "bio": "DevOps engineer focused on automation and infrastructure as code. Experienced in building reliable CI/CD pipelines and managing cloud infrastructure."
+  },
+  {
+    "id": "w3",
+    "name": "Emma Thompson",
+    "title": "Data Scientist",
+    "skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "SQL", "Pandas", "NumPy", "Data Visualization", "Statistics", "R"],
+    "experience_years": 4,
+    "location": "Boston, MA",
+    "bio": "Data scientist specializing in machine learning and predictive analytics. Strong background in statistical modeling and deep learning."
+  },
+  {
+    "id": "w4",
+    "name": "James Wilson",
+    "title": "Backend Engineer",
+    "skills": ["Java", "Spring Boot", "Microservices", "Kafka", "MongoDB", "MySQL", "Redis", "REST APIs", "Docker", "Kubernetes"],
+    "experience_years": 6,
+    "location": "Seattle, WA",
+    "bio": "Backend engineer with expertise in building high-performance microservices. Experienced in distributed systems and event-driven architectures."
+  },
+  {
+    "id": "w5",
+    "name": "Aisha Patel",
+    "title": "Frontend Developer",
+    "skills": ["React", "Vue.js", "JavaScript", "TypeScript", "HTML5", "CSS3", "Tailwind CSS", "Webpack", "Redux", "Next.js"],
+    "experience_years": 3,
+    "location": "New York, NY",
+    "bio": "Creative frontend developer passionate about building beautiful and performant user interfaces. Expert in modern JavaScript frameworks."
+  },
+  {
+    "id": "w6",
+    "name": "David Kim",
+    "title": "Cloud Architect",
+    "skills": ["AWS", "Azure", "GCP", "Terraform", "Kubernetes", "Docker", "Serverless", "Microservices", "Security", "Network Design"],
+    "experience_years": 9,
+    "location": "Los Angeles, CA",
+    "bio": "Cloud architect with extensive experience designing and implementing multi-cloud solutions. Expert in cloud security and cost optimization."
+  },
+  {
+    "id": "w7",
+    "name": "Lisa Anderson",
+    "title": "Mobile Developer",
+    "skills": ["React Native", "Swift", "Kotlin", "iOS", "Android", "Firebase", "REST APIs", "Redux", "Git", "Agile"],
+    "experience_years": 4,
+    "location": "Chicago, IL",
+    "bio": "Mobile developer experienced in building cross-platform applications. Skilled in both native and hybrid mobile development."
+  },
+  {
+    "id": "w8",
+    "name": "Robert Martinez",
+    "title": "ML Engineer",
+    "skills": ["Python", "TensorFlow", "PyTorch", "MLOps", "Docker", "Kubernetes", "AWS SageMaker", "Computer Vision", "NLP", "Deep Learning"],
+    "experience_years": 5,
+    "location": "San Jose, CA",
+    "bio": "Machine learning engineer specializing in deploying ML models at scale. Experience with both computer vision and natural language processing."
+  },
+  {
+    "id": "w9",
+    "name": "Jennifer Lee",
+    "title": "Product Manager",
+    "skills": ["Product Strategy", "Agile", "User Research", "Data Analysis", "SQL", "Roadmap Planning", "Stakeholder Management", "A/B Testing", "Analytics", "Leadership"],
+    "experience_years": 8,
+    "location": "Denver, CO",
+    "bio": "Product manager with a technical background. Experienced in leading cross-functional teams and delivering successful products from ideation to launch."
+  },
+  {
+    "id": "w10",
+    "name": "Chris Taylor",
+    "title": "Security Engineer",
+    "skills": ["Cybersecurity", "Penetration Testing", "Python", "Network Security", "Cloud Security", "SIEM", "Incident Response", "Compliance", "Cryptography", "Risk Assessment"],
+    "experience_years": 6,
+    "location": "Washington, DC",
+    "bio": "Security engineer focused on protecting cloud infrastructure and applications. Expert in vulnerability assessment and security best practices."
+  }
+]
